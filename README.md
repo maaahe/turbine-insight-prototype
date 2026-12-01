@@ -1,3 +1,3 @@
 # Turbine Insight prototype
 
-Only the encrypted, password-protected build of the prototype is published here.
+Interactive prototypes for the Turbine Insight case study (Part 1 at the root, /part-2/, /part-3/, /part-3-primer/, /part-3-geist/).
